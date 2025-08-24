@@ -1,0 +1,149 @@
+/* General Page Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1a73e8;
+    margin-bottom: 25px;
+}
+
+/* Chat List Styles */
+.chat-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.chat-item {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 15px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.chat-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.chat-header {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.chat-from {
+    color: #1a73e8;
+}
+
+.chat-to {
+    color: #e91e63;
+}
+
+.chat-msg {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.chat-time {
+    font-size: 12px;
+    color: #888;
+    text-align: right;
+}
+
+/* New Chat Form Styles */
+.new-chat {
+    margin-top: 30px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.new-chat h2 {
+    margin-top: 0;
+    color: #1a73e8;
+    margin-bottom: 15px;
+}
+
+.new-chat form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.new-chat input,
+.new-chat textarea {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.new-chat input:focus,
+.new-chat textarea:focus {
+    border-color: #1a73e8;
+    box-shadow: 0 0 5px rgba(26, 115, 232, 0.3);
+    outline: none;
+}
+
+.new-chat textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.new-chat button {
+    padding: 12px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.new-chat button:hover {
+    background-color: #155ab6;
+    transform: translateY(-2px);
+}
+
+.new-chat a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.new-chat a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+
+    .chat-item, .new-chat {
+        padding: 15px;
+    }
+
+    .chat-msg {
+        font-size: 14px;
+    }
+}

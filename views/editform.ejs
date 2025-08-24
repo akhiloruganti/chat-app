@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Chat</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Edit Chat Message</h1>
+        <div class="new-chat">
+            <form action="/chats/<%= chatted._id %>?_method=PUT" method="POST">
+                <!-- method override is needed if using form -->
+                <input type="text" name="form" value="<%= chatted.form %>" required>
+                <input type="text" name="to" value="<%= chatted.to %>" required>
+                <textarea name="msg" required><%= chatted.msg %></textarea>
+                <button type="submit">Update Message</button>
+            </form>
+        </div>
+        <a href="/">← Back to All Chats</a>
+    </div>
+</body>
+</html>
